@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KEUSSAL AI Service Advisor</title>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+    defer>
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<header>
+  <h1>KEUSSAL AI Service Advisor</h1>
+  <p>Automotive Help Center & AI-Powered Assistance</p>
+</header>
+<main>
+  <section>
+    <h2>Welcome to KEUSSAL Help Center</h2>
+
+    <div class="card">
+      <h3>How can we help you?</h3>
+
+      <p>
+        Find helpful automotive maintenance information,
+        explore common vehicle problems, and get general
+        guidance from our AI-powered assistant.
+      </p>
+    </div>
+  </section>
+  <section id="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="card">
+    <h3>Why is my car engine overheating?</h3>
+
+    <p>
+      Engine overheating can result from low coolant levels,
+      coolant leaks, a faulty thermostat, radiator problems,
+      or a malfunctioning cooling fan.
+    </p>
+
+    <p>
+      If your engine overheats, stop safely and turn off
+      the engine. Never open the radiator cap while
+      the engine is hot.
+    </p>
+
+    <p>
+      These are general recommendations.
+      A qualified technician should inspect the vehicle
+      to determine the exact cause.
+    </p>
+  </div>
+
+<div class="card">
+  <h3>Why does my car vibrate when braking?</h3>
+
+  <p>
+    Vibrations during braking may be caused by uneven
+    brake disc wear, worn brake pads, suspension problems,
+    or looseness in steering components.
+  </p>
+
+  <p>
+    If the vibrations are severe, braking performance
+    decreases, or unusual noises occur, avoid driving
+    the vehicle until it has been inspected.
+  </p>
+
+  <p>
+    A qualified technician should check the braking
+    and suspension systems to identify the cause.
+  </p>
+</div>
+
+<div class="card">
+  <h3>Why is my diesel engine losing power?</h3>
+
+  <p>
+    A loss of power in a diesel engine may be caused by
+    clogged air or fuel filters, turbocharger problems,
+    fuel injection faults, or a restricted diesel
+    particulate filter (DPF).
+  </p>
+
+  <p>
+    Some vehicles automatically enter reduced-power
+    mode when the engine control system detects a fault.
+    This helps limit potential engine damage.
+  </p>
+
+  <p>
+    If power loss occurs suddenly, avoid risky overtaking.
+    If you notice severe engine noise, heavy smoke,
+    or a flashing warning light, stop safely and
+    seek professional assistance.
+  </p>
+
+  <p>
+    A diagnostic scan and mechanical inspection are
+    recommended to identify the underlying cause.
+  </p>
+</div>
+
+<div class="card">
+  <h3>What should I do if my check engine light comes on?</h3>
+
+  <p>
+    The check engine light indicates that the vehicle's
+    onboard diagnostic system has detected a potential
+    problem. Possible causes range from a loose fuel cap
+    to engine, emissions, or sensor faults.
+  </p>
+
+  <p>
+    If the light stays on steadily and the vehicle runs
+    normally, arrange a diagnostic inspection as soon
+    as practical. Avoid unnecessary driving until the
+    cause is understood.
+  </p>
+
+  <p>
+    If the light flashes, the engine runs roughly,
+    or you notice a significant loss of power, stop
+    safely and seek professional assistance.
+  </p>
+
+  <p>
+    Reading the diagnostic trouble codes (DTCs) with
+    an appropriate scan tool can help identify the
+    affected system. A fault code alone does not
+    confirm which component needs replacement.
+  </p>
+</div>
+
+<div class="card">
+  <h3>Why does my car battery keep draining?</h3>
+
+  <p>
+    Repeated battery discharge may be caused by an aging
+    battery, a faulty alternator, loose or corroded
+    battery terminals, or an electrical component
+    that continues consuming power when the vehicle
+    is switched off.
+  </p>
+
+  <p>
+    Frequent short trips can also prevent the battery
+    from recharging sufficiently, particularly when
+    electrical accessories are used extensively.
+  </p>
+
+  <p>
+    A technician can perform a battery health test,
+    check the charging system, and measure parasitic
+    current draw to identify the source of the problem.
+  </p>
+
+  <p>
+    Avoid repeatedly jump-starting the vehicle without
+    investigating the cause, as the underlying fault
+    may remain unresolved.
+  </p>
+</div>
+
+<div class="card">
+  <h3>How often should I change my engine oil?</h3>
+
+  <p>
+    Engine oil change intervals depend on the vehicle
+    manufacturer, engine type, oil specification,
+    driving conditions, and maintenance schedule.
+  </p>
+
+  <p>
+    Frequent short trips, heavy traffic, dusty roads,
+    and demanding operating conditions may require
+    shorter maintenance intervals.
+  </p>
+
+  <p>
+    Always follow the manufacturer's recommended
+    maintenance schedule and use engine oil that
+    meets the required specification.
+  </p>
+
+  <p>
+    A qualified technician can help determine
+    an appropriate maintenance schedule based
+    on your vehicle and driving conditions.
+  </p>
+</div>
+
+</section>
+
+<section id="ai-assistant">
+  <h2>AI Automotive Assistant</h2>
+
+  <div class="card">
+    <h3>Need additional guidance?</h3>
+
+    <p>
+      Our AI-powered assistant can help you understand
+      common vehicle problems, learn about maintenance,
+      and explore possible causes of automotive symptoms.
+    </p>
+
+    <p>
+      The assistant supports multiple languages and
+      provides general automotive guidance.
+      It does not replace a professional vehicle inspection.
+    </p>
+
+    <p>
+      To get started, click the AI Connect chat button
+      in the bottom-right corner of this page.
+      Depending on your configuration, you may need
+      to connect a supported AI account.
+    </p>
+  </div>
+</section>
+
+</main>
+
+ 
+<aiconnect-chat
+  variant="popup"
+  heading="KEUSSAL AI Service Advisor"
+  system="You are an automotive service assistant for KEUSSAL MOTORS. Answer questions about vehicle maintenance and explain automotive problems clearly and simply. Always respond in the same language as the user's question. Provide general guidance only. Never claim to provide a definitive mechanical diagnosis. For potentially dangerous situations, prioritize vehicle and personal safety.">
+</aiconnect-chat>
+
+</body>
+</html>
+
