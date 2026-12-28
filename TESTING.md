@@ -20,6 +20,7 @@ I created this project to learn how AI Connect works and to show my technical su
 - TensorPass AI Connect
 - AI Wallet
 - Google Gemini
+- GitHub Pages
 
 The project does not use a database.
 
@@ -32,6 +33,10 @@ The project does not use a database.
 - Connect Gemini: Passed
 - Send a question and get an AI response: Passed
 - Use the chat after updating the website: Passed
+- Publish the website with GitHub Pages: Passed
+- Open the public website: Passed
+- Use Gemini through AI Wallet on the public website: Passed
+- Get an AI response without AI Wallet or a connected account: Not successful
 
 ### 4. A Problem I Had
 
@@ -66,27 +71,70 @@ The assistant answered in the correct language each time.
 
 I also checked that the answers were easy to understand and included safety advice when needed.
 
-### 6. What Works
+### 6. Public Website Test
+
+After publishing the project on GitHub Pages, I opened the public website.
+
+Website:
+https://yacintheb.github.io/keussal-ai-service-advisor/
+
+I tested the following:
+
+- Open the public website: Passed
+- Display the automotive FAQ: Passed
+- Open AI Connect: Passed
+- Authorize AI Wallet for the website: Passed
+- Connect Gemini: Passed
+- Ask a question in English: Passed
+- Receive an AI response: Passed
+
+My test question was:
+
+"What should I check before a long car trip?"
+
+Gemini returned a checklist with advice about tires, fluids, brakes, lights, battery, and other safety checks.
+
+The response was in English and included safety recommendations.
+
+### 7. Test Without AI Wallet
+
+I also tested the public website without AI Wallet or a connected AI account.
+
+My test question was:
+
+"What can cause a car battery to drain overnight?"
+
+The question appeared in the chat, but I did not receive an AI response.
+
+The chat displayed options to install AI Wallet or sign in with OpenRouter.
+
+Result: Not successful without an AI connection.
+
+I decided to keep the current integration because the assistant works with AI Wallet and Gemini.
+
+### 8. What Works
 
 - The website displays six automotive FAQ articles.
 - AI Connect opens correctly.
 - Gemini answers automotive questions.
 - The assistant can answer in different languages.
 - The assistant gives general advice and recommends professional help when needed.
+- The public website works with Gemini through AI Wallet.
 
-### 7. Current Limitations
+### 9. Current Limitations
 
 - The FAQ articles are not directly connected to the AI assistant.
 - Users may need AI Wallet and a supported AI account.
+- I did not get an AI response during my test without an AI connection.
 - The assistant cannot confirm the exact cause of a car problem.
-- I have not tested the website on different browsers and devices yet.
-- I have not tested the public version of the website yet.
+- I have not tested the website on different browsers and devices.
 
-### 8. What I Learned
+### 10. What I Learned
 
 This project helped me understand how to add AI Connect to a simple website.
 
 I also learned how to test an integration, investigate a connection problem, and document the steps I followed.
 
-My next step is to publish the website on GitHub and test it online.
+I tested the project locally and online.
 
+This experience helped me practice skills that are useful for technical support.
