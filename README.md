@@ -60,7 +60,6 @@ You can read more about my tests and the steps I followed in [TESTING.md](TESTIN
 - AI responses depend on the connected AI provider.
 - Some visitors may need AI Wallet and a supported AI account.
 - The assistant provides general information, not a confirmed mechanical diagnosis.
-- Public deployment and testing are still pending.
 
 ## Why I Built This Project
 
@@ -72,9 +71,16 @@ These are skills I want to continue developing as a Support Specialist.
 
 ## Project Status
 
-The local prototype is working.
+The website is published and working online.
 
-The next step is to publish the website and test the public version.
+I tested AI Connect with Gemini through AI Wallet
+on the public website and received an AI response.
+
+Live demo:
+https://yacintheb.github.io/keussal-ai-service-advisor/
+
+I have not tested access without AI Wallet yet.
+
 
 ## AI Connect
 
